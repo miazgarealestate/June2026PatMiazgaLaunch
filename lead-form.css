@@ -1,0 +1,14 @@
+/* Community-page inquiry form */
+.lead-inquiry{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:680px;margin-top:20px;position:relative}
+.lead-inquiry label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--stone)}
+.lead-inquiry input:not([type=checkbox]),.lead-inquiry textarea{font:inherit;font-size:16px;font-weight:400;padding:11px 12px;border:1px solid var(--border);border-radius:6px;background:var(--white);color:var(--ink);width:100%;box-sizing:border-box}
+.lead-inquiry .lead-wide{grid-column:1/-1}
+.lead-inquiry .lead-check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400}
+.lead-inquiry .lead-check input{margin-top:3px}
+.lead-inquiry button{justify-self:start;border:0;cursor:pointer;font-family:inherit}
+.lead-inquiry button[disabled]{opacity:.6;cursor:wait}
+.lead-inquiry .lead-status{grid-column:1/-1;margin:0;font-size:14px}
+.lead-inquiry .lead-status[data-state=error]{color:#b00020}
+.lead-inquiry .lead-hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
+@media(max-width:600px){.lead-inquiry{grid-template-columns:1fr}}
+#ask{scroll-margin-top:80px}
